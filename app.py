@@ -452,3 +452,40 @@ else:
         if st.button("🎊 Konfetiyi Tekrar Patlat", use_container_width=True):
             st.balloons()
             konfeti_patlat()
+st.markdown("""
+<style>
+div[role="radiogroup"],
+div[role="radiogroup"] label,
+div[role="radiogroup"] p,
+div[role="radiogroup"] span {
+    color: #4f1a2d !important;
+}
+
+div[data-testid="stRadio"] > div {
+    background-color: rgba(255, 244, 248, 0.96) !important;
+    border-radius: 16px !important;
+    padding: 12px 16px !important;
+    border: 2px solid #e7b5c4 !important;
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, #f3a6bf, #e0769a) !important;
+    color: #3d1020 !important;
+    border: 2px solid #cf668b !important;
+    border-radius: 14px !important;
+    font-weight: 700 !important;
+}
+
+.stButton > button:disabled {
+    background: #f5dce4 !important;
+    color: #8b5a6b !important;
+    opacity: 1 !important;
+}
+
+input[type="text"] {
+    background-color: #fff6f9 !important;
+    color: #4f1a2d !important;
+    border: 2px solid #e2a8ba !important;
+}
+</style>
+""", unsafe_allow_html=True)
